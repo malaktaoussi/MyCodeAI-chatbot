@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCodeAI - Advanced AI Code Assistant</title>
+    <link rel="stylesheet" href="chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page">
+        <header>
+            <div class="container">
+                <nav class="navbar">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        MyCodeAI
+                    </a>
+                    <ul class="nav-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Solutions</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <a href="#" class="btn btn-outline">Sign In</a>
+                        <button id="start-now" class="btn btn-primary">Try MyCodeAI <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fas fa-rocket"></i> AI-Powered Code Assistant
+                    </div>
+                    <h1>Build Better Code with Intelligent AI Assistance</h1>
+                    <p>MyCodeAI uses advanced cosine similarity and intent matching to understand your programming queries and provide accurate, context-aware responses in real-time.</p>
+                    <div class="hero-actions">
+                        <button id="start-chat" class="btn btn-primary">
+                            <i class="fas fa-comments"></i> Start Chatting
+                        </button>
+                        <a href="#" class="btn btn-outline">
+                            <i class="fas fa-book-open"></i> View Documentation
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-value">10K+</div>
+                            <div class="stat-label">Developers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">50K+</div>
+                            <div class="stat-label">Questions Answered</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">15+</div>
+                            <div class="stat-label">Languages Supported</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">How It Works</span>
+                    <h2 class="section-title">Advanced AI for Developers</h2>
+                    <p class="section-description">MyCodeAI combines cutting-edge natural language processing with programming expertise to deliver exceptional coding assistance.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Intent Recognition</h3>
+                        <p>Our advanced system identifies the purpose behind your queries to route them to the appropriate response algorithms.</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Cosine Similarity</h3>
+                        <p>Sophisticated vector analysis compares your code questions with our extensive knowledge base to find the most relevant solutions.</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Multi-Language Support</h3>
+                        <p>Get assistance with JavaScript, Python, Java, C++, and more. Our AI understands syntax and semantics across programming languages.</p>
+                        <a href="#" class="feature-link">
+                            Learn more <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo">
+            <div class="container">
+                <div class="demo-container">
+                    <div class="demo-content">
+                        <span class="section-label">Live Demo</span>
+                        <h2 class="section-title">See MyCodeAI in Action</h2>
+                        <p class="section-description">Watch how MyCodeAI can help you solve complex programming challenges with intelligent responses and code examples.</p>
+                        <div class="hero-actions">
+                            <button id="start-demo" class="btn btn-primary">
+                                <i class="fas fa-play"></i> Try Interactive Demo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="demo-visual">
+                        <div class="code-block">
+                            <div class="code-comment">// Ask MyCodeAI to explain a concept</div>
+                            <div><span class="code-keyword">const</span> <span class="code-function">response</span> = myCodeAI.ask(<span class="code-string">"Explain React hooks"</span>);</div>
+                            <br>
+                            <div class="code-comment">// Get detailed explanation with examples</div>
+                            <div>console.<span class="code-function">log</span>(response);</div>
+                            <br>
+                            <div class="code-comment">// Output: Detailed explanation of React hooks</div>
+                            <div class="code-comment">// with useState and useEffect examples</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Testimonials</span>
+                    <h2 class="section-title">What Developers Say</h2>
+                    <p class="section-description">Hear from developers who have transformed their coding workflow with MyCodeAI.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            "MyCodeAI has revolutionized how I approach debugging. It understands my code context and provides relevant solutions instantly."
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JS</div>
+                            <div class="author-info">
+                                <h4>Jamie Smith</h4>
+                                <p>Senior Frontend Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            "As a full-stack developer, I work with multiple languages. MyCodeAI's ability to context-switch between them is incredible."
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AR</div>
+                            <div class="author-info">
+                                <h4>Alex Rodriguez</h4>
+                                <p>Full-Stack Engineer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            "The cosine similarity approach means MyCodeAI actually understands what I'm asking, not just keyword matching. Game changer!"
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">TP</div>
+                            <div class="author-info">
+                                <h4>Taylor Park</h4>
+                                <p>DevOps Specialist</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">Pricing</span>
+                    <h2 class="section-title">Choose Your Plan</h2>
+                    <p class="section-description">Flexible pricing options for developers of all levels.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <div class="pricing-name">Hobbyist</div>
+                            <div class="pricing-price">$0<span class="pricing-period">/month</span></div>
+                        </div>
+                        <div class="pricing-features">
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> 50 requests per day
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Basic code assistance
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> 5 programming languages
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Community support
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%;">Get Started</button>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="pricing-header">
+                            <div class="pricing-name">Professional</div>
+                            <div class="pricing-price">$19<span class="pricing-period">/month</span></div>
+                        </div>
+                        <div class="pricing-features">
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> 500 requests per day
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Advanced code assistance
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> 15+ programming languages
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Priority support
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Code explanation
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" style="width: 100%;">Get Started</button>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <div class="pricing-name">Enterprise</div>
+                            <div class="pricing-price">$49<span class="pricing-period">/month</span></div>
+                        </div>
+                        <div class="pricing-features">
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Unlimited requests
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Full feature access
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> All programming languages
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> 24/7 dedicated support
+                            </div>
+                            <div class="pricing-feature">
+                                <i class="fas fa-check"></i> Team collaboration
+                            </div>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%;">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label">FAQ</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-description">Find answers to common questions about MyCodeAI.</p>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            How does MyCodeAI understand my code questions?
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            MyCodeAI uses advanced cosine similarity algorithms and intent matching to analyze your queries. It compares your questions against a vast knowledge base of programming concepts to provide the most relevant answers.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            What programming languages does MyCodeAI support?
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            MyCodeAI supports over 15 programming languages including JavaScript, Python, Java, C++, C#, PHP, Ruby, Go, Rust, Swift, Kotlin, TypeScript, HTML, CSS, and SQL.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            Can MyCodeAI help with debugging?
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            Yes! MyCodeAI can help identify common errors, suggest fixes, and explain why certain bugs occur. You can share error messages or describe the issue you're facing.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            Is MyCodeAI suitable for beginners?
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            Absolutely! MyCodeAI is designed to help developers of all skill levels. It can explain basic concepts in simple terms while also handling advanced programming challenges for experienced developers.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>MyCodeAI</h3>
+                        <p>Revolutionizing developer productivity through advanced AI chatbot technology.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-discord"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Product</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Features</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Solutions</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Pricing</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Documentation</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Resources</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Blog</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Tutorials</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Support</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> API Reference</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Company</h3>
+                        <ul class="footer-links">
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Careers</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 MyCodeAI. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Chatbot Page -->
+    <div id="chatbot-page" class="chat-container">
+        <div class="chat-header">
+            <button class="back-btn" id="back-to-landing">
+                <i class="fas fa-arrow-left"></i>
+            </button>
+            <div class="chat-header-info">
+                <div class="chat-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div>
+                    <div class="chat-title">MyCodeAI Assistant</div>
+                    <div class="chat-status">
+                        <span class="status-indicator"></span>
+                        Online
+                    </div>
+                </div>
+            </div>
+            <div></div> <!-- Empty div for flex alignment -->
+        </div>
+       <div class="chat-messages" id="chat-messages">
+    <div class="message bot-message">
+        <div>Hello! I'm MyCodeAI, your coding assistant. I can help with HTML, CSS, JavaScript, and programming basics. What would you like to know?</div>
+        <div class="message-time">Just now</div>
+    </div>
+</div>
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+                <textarea class="chat-input" id="user-input" placeholder="Type your code question here..." rows="1"></textarea>
+                <button class="send-btn" id="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+          <div class="suggestions">
+    <div class="suggestion">What is HTML?</div>
+    <div class="suggestion">What is CSS?</div>
+    <div class="suggestion">What is JavaScript?</div>
+    <div class="suggestion">How to center a div?</div>
+</div>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>

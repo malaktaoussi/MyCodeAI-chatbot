@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCodeAI - AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Landing Page -->
+    <div id="landing-page">
+        <header>
+            <div class="container">
+                <nav class="navbar">
+                    <a href="#" class="logo">
+                        <i class="fas fa-robot"></i> MyCodeAI
+                    </a>
+                    <ul class="nav-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="container">
+                <h1>Intelligent Conversations with AI</h1>
+                <p>Our advanced chatbot uses cosine similarity and intent matching to understand your queries and provide accurate, context-aware responses in real-time.</p>
+                <button id="start-now" class="btn">Start Now <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="section-title">
+                    <h2>How Our AI Chatbot Works</h2>
+                    <p>Leveraging cutting-edge natural language processing techniques to deliver exceptional conversational experiences</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Intent Recognition</h3>
+                        <p>Our system identifies the purpose behind your message to route it to the appropriate response algorithm.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Cosine Similarity</h3>
+                        <p>Advanced vector analysis compares your query with our knowledge base to find the most relevant information.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Natural Responses</h3>
+                        <p>Generates human-like responses that are contextually appropriate and conversationally fluent.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>MyCodeAI</h3>
+                        <p>Revolutionizing customer service and support through advanced AI chatbot technology.</p>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">Features</a></li>
+                            <li><a href="#">How It Works</a></li>
+                            <li><a href="#">Pricing</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Resources</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">Documentation</a></li>
+                            <li><a href="#">API Reference</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Support</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">info@MyCodeAI.com</a></li>
+                            <li><a href="#">+1 (555) 123-4567</a></li>
+                            <li><a href="#">123 AI Street, Tech City</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 MyCodeAI. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Chatbot Page -->
+    <div id="chatbot-page" class="chat-container">
+        <div class="chat-header">
+            <button class="back-btn" id="back-to-landing">
+                <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <h2>MyCodeAI Assistant</h2>
+            <div></div> <!-- Empty div for flex alignment -->
+        </div>
+       <div class="chat-messages" id="chat-messages">
+    <div class="message bot-message">
+        Hello! I'm MyCodeAI, your coding assistant. I can help with HTML, CSS, JavaScript, and programming basics. What would you like to know?
+    </div>
+</div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Type your message here...">
+            <button class="send-btn" id="send-btn">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
